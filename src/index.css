@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+
+
+
+@layer base{
+  html{
+    @apply h-[100vh]
+  }
+  body{
+    @apply bg-white text-black h-[100vh];
+
+  }
+  button{
+    @apply bg-white text-black;
+  }
+}
+
